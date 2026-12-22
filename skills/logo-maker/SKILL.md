@@ -60,7 +60,7 @@ If `rsvg-convert`, `inkscape`, or `npx sharp-cli` is available, also render PNGs
 
 Accept edits like "bolder", "different icon", "make it green", "stacked layout". Re-render and re-preview. Final package in `./logo-output/<slug>/final/`:
 
-- `logo-primary.svg` (full color), `logo-horizontal.svg`, `logo-stacked.svg`
+- `logo-primary.svg` (full color), `logo-stacked.svg`, and `logo-horizontal.svg` if the primary is not already horizontal
 - `icon.svg` (symbol only) + `favicon` 32/180/512 PNG if tools allow
 - `logo-mono-black.svg`, `logo-mono-white.svg`, `logo-on-dark.svg`
 - `brand-sheet.html`: name, tagline, palette (HEX/RGB), typography, clear-space rule (= height of the symbol's main element), minimum size, do/don't (no stretching, no recolor outside palette, no busy backgrounds).
