@@ -10,7 +10,7 @@ Made from the prompt under [Use](#use):
 
 ![Saigon Brew: a coffee bean split by a river-shaped curve, shown as a logo on light and dark, a round badge and an "sb" app icon](examples/saigon-brew/overview.svg)
 
-All the files are in [examples/saigon-brew](examples/saigon-brew): the three concepts, then the first one as a finished set (primary, stacked, icon, black, white and on dark). Saigon Brew is a made-up company, and the lettering is [Poppins](https://fonts.google.com/specimen/Poppins) turned into shapes, so no font is needed.
+All the files are in [examples/saigon-brew](examples/saigon-brew): the three concepts, then the first one as a finished set (primary, which is horizontal, then stacked, icon, black, white and on dark). Saigon Brew is a made-up company, and the lettering is [Poppins](https://fonts.google.com/specimen/Poppins) turned into shapes, so no font is needed.
 
 ## Install
 
