@@ -2,7 +2,7 @@
 
 An open-source agent skill that designs logos from a plain-language company description.
 
-Describe the business (name, what it does, audience, tone) and get 3 distinct SVG logo concepts, a preview page, then a full variation set (horizontal, stacked, icon, mono, on-dark) and a small brand sheet.
+Describe the business (name, what it does, audience, tone) and get 3 distinct SVG logo concepts, a preview page, then a full variation set (primary, stacked, icon, mono, on-dark) and a small brand sheet.
 
 ## Example
 
@@ -37,7 +37,7 @@ Or invoke it directly with `/logo-maker`.
 
 - 3 concepts: symbol + wordmark, lettermark/wordmark, emblem/abstract mark
 - `preview.html` with light/dark backgrounds and 16/32/64px tests
-- Final set: primary, horizontal, stacked, icon, mono black/white, on-dark SVGs
+- Final set: primary, stacked, icon, mono black/white, on-dark SVGs, plus a horizontal one if the primary is not
 - `brand-sheet.html`: palette, typography, clear space, minimum size, do/don't
 
 ## Not included
